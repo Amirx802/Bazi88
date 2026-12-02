@@ -1,0 +1,1 @@
+{"name":"bazigardi","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
